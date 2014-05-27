@@ -1,0 +1,8 @@
+## 2014/05/27
+
+* Reviewed list of current issues
+* Opened voting on #8 
+* Fixed typo in spec and closed #5 
+* Assigned @panesofglass responsibility for drafting Middleware extension #6 and Security extension #7 
+* Assigned @skoon responsibility for updating owin.org site with voting rules #12 
+* Left #9 and #11 open for further discussion
