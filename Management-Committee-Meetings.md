@@ -1,3 +1,18 @@
+## 2014/07/22
+
+* Reviewed list of current issues.
+* Rejected and closed #11 and asked @damianh to re-submit with revised wording
+* Responded to #9 and will open for voting next week if no further, major discussion
+* @markrendle to look into #6 and #7 
+* @skoon making progress on #18 and picking up #19 
+* Made small modifications to http://owin.org/
+
+## 2014/06/25
+
+* Reviewed list of current issues
+* Opened #11 for voting
+* Added @markrendle to the committee members as he was next on the list by votes
+
 ## 2014/05/27
 
 * Reviewed list of current issues
