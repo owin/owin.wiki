@@ -7,11 +7,15 @@
 * @skoon making progress on #18 and picking up #19 
 * Made small modifications to http://owin.org/
 
+@markrendle, @skoon, @panesofglass attended
+
 ## 2014/06/25
 
 * Reviewed list of current issues
 * Opened #11 for voting
 * Added @markrendle to the committee members as he was next on the list by votes
+
+@markrendle, @skoon, @panesofglass attended
 
 ## 2014/05/27
 
@@ -25,3 +29,5 @@
 * Created #13 to clean up repositories
 * Merged [PR #25](https://github.com/owin/owin/pull/25) in owin.
 * Plan to rename old NuGet packages with a prefix of `[Obsolete] `, e.g. `[Obsolete] Owin`
+
+@markrendle, @skoon, @panesofglass attended
