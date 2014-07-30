@@ -30,4 +30,4 @@
 * Merged [PR #25](https://github.com/owin/owin/pull/25) in owin.
 * Plan to rename old NuGet packages with a prefix of `[Obsolete] `, e.g. `[Obsolete] Owin`
 
-@markrendle, @skoon, @panesofglass attended
+@skoon, @panesofglass attended
