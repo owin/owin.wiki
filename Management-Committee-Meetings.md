@@ -1,3 +1,11 @@
+## 2014/09/15
+
+* @skoon has updated the [OWIN website repo](https://github.com/owin/owin.github.io) to use Grunt to generate the static site from the markdown files in the [OWIN spec repo](https://github.com/owin/owin).
+* @markrendle plans to begin work on the Middleware spec soon.
+* Per comment in the mailing list from @serialseb, we will start posting agenda items and holding open discussions rather than having such discussions in these meetings. These meetings will instead focus on momentum and how to engage the community to maintain and increase momentum.
+
+@markrendle and @panesofglass attended
+
 ## 2014/07/22
 
 * Reviewed list of current issues.
