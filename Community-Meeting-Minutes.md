@@ -6,6 +6,8 @@
 * Sebastian Lambla
 * Ryan Riley
 
+## Minutes
+
 [8/19/15, 1:06:26 PM] Ryan Riley: Quick agenda:
 
 1. Review what went well over the past year?
